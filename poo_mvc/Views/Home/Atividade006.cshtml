@@ -1,0 +1,17 @@
+﻿@using poo_mvc.Models;
+
+@{
+    ViewData["Title"] = "Atividade006";
+    Motorista motorista = new Motorista();
+    Carro carro = new Carro();
+
+    carro.motorista = motorista;
+    carro.modelo = "Uno";
+    motorista.nome = "Gabriel";
+    motorista.cnh = 566644;
+}
+
+<h1>Atividade006</h1>
+<p>Modelo: @carro.modelo</p>
+<p>Motorista: @motorista.nome</p>
+<p>Cnh: @motorista.cnh</p>

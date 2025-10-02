@@ -1,0 +1,17 @@
+﻿@using poo_mvc.Models;
+@model Calc
+@{
+    ViewData["Title"] = "Calculadora";
+}
+
+<h1>Calculadora</h1>
+
+<form method="post">
+
+    <input type="number" asp-for="v1" />
+    <input type="number" asp-for="v2" />
+    <button type="submit">Enviar</button>
+    </form>
+
+    <p>Resultado: @Model.resultado</p>
+    <p>Resultado: @Model.resultado2</p>

@@ -1,0 +1,16 @@
+﻿@using poo_mvc.Models;
+@{
+    ViewData["Title"] = "atividade004";
+    Leao leao = new Leao();
+
+    leao.especie = "Carnivoro";
+    leao.qtdepatas = 4;
+    leao.nome = "Junior";
+    leao.idade = 20;
+}
+
+<h1> Atividade004 </h1>
+<p>Especie: @leao.especie</p>
+<p>Quantidade de patas: @leao.qtdepatas</p>
+<p>Nome: @leao.nome</p>
+<p>Idade: @leao.idade</p>
